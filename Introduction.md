@@ -11,7 +11,6 @@
 <br>
 <br>
 <br>
-<br>
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/10d00020-e6e3-4d19-9ef4-9b5e69b040df">
 
