@@ -32,20 +32,9 @@
 
 <p> Once you garnish your nuts, you can make multiple variations of them! </p>
 
-<ul>
- <li> Sweetened </li>
- <ul>
-  <li> Obtain via either applying Sugar to a garnished nut or combining Sugar with a garnished nut in a crafting grid. </li>
- </ul>
- <li> Chocolate Glazed </li>
- <ul>
-  <li> Obtain via providing a spout with 250mb of Chocolate, and then place a garnished nut underneath in order to reap the benefits. </li>
- </ul>
- <li> Honeyed </li>
- <ul>
-  <li> Obtain via providing a spout with 250mb of Honey, and then place a garnished nut underneath in order to reap the benefits. </li>
- </ul>
-</ul>
+<p> Sweetened Nuts can be obtained via either applying or combining (in a crafting grid) Sugar onto a garnished nut. </p>
+<p> Chocolate Glazed Nuts can be obtained by providing a Spout with 250mb of Chocolate and placing a garnished nut underneath. </p>
+<p> Honeyed Nuts can be obtained by providing a Spout with 250mb of Honey and placing a garnished nut underneath. </p>
 
 <p> Each of these variations provides the consumer with increased saturation and nutrition. </p>
 
