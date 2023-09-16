@@ -4,22 +4,28 @@
 
 <img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/314fe6c5-90e4-41a1-a093-20c110e6dcce">
 
-<p> Scattered around Plains biomes, you will occasionally find nuts on trees looking similar to Oak. In order to obtain regular, ungarnished nuts you will need to break these leaves. </p>
+<p align="left"> Scattered around Plains biomes, you will occasionally find nuts on trees looking similar to Oak. In order to obtain regular, ungarnished nuts you will need to break these leaves. </p>
 
-<p> 1 out of the different variations of nuts will drop from it in their ungarnished/uncracked form. These are essential in reproduction as well, so you may want to save some before consumption! </p>
+<p align="left"> 1 out of the different variations of nuts will drop from it in their ungarnished/uncracked form. These are essential in reproduction as well, so you may want to save some before consumption! </p>
 
-<p> Providing a Millstone or a pair of Crushing Wheels an ungarnished nut (or a garnished nut) will give you 1-2 cracked nuts, which are used to replant and grow into more nut trees. These provide you with the specific nut that was planted, as opposed to the random drops of the other leaves. </p>
+<p align="left"> Providing a Millstone or a pair of Crushing Wheels an ungarnished nut (or a garnished nut) will give you 1-2 cracked nuts, which are used to replant and grow into more nut trees. These provide you with the specific nut that was planted, as opposed to the random drops of the other leaves. </p>
 
 <h3 align="right"> Preparing Your Kitchen! </h3>
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/e74a5295-a4bc-4457-8e52-8a3da747947b">
 
-<p> The next step to creating a feast is to make sure your nuts taste better than they would ungarnished. But how? Well, you take 250mb of water, 2 wheat seeds (pumpkin, pumpkin seeds, beetroot seeds, melon seeds), and 1 sugar inside of a basin and mix it. You'll then get 250mb of Liquid Garnish, which is the exact amount you need to use in order to garnish your nuts! </p>
+<p align="right"> The next step to creating a feast is to make sure your nuts taste better than they would ungarnished. But how? Well, you take 250mb of water, 2 wheat seeds (pumpkin, pumpkin seeds, beetroot seeds, melon seeds), and 1 sugar inside of a basin and mix it. You'll then get 250mb of Liquid Garnish, which is the exact amount you need to use in order to garnish your nuts! </p>
 
-<p> In order to obtain garnished nuts, you can either use the method listed above, or you can use a Garnish Compound via item application. You can get Garnish Compound via crushing Solidified Garnish Blocks, which we'll go over later. </p>
+<p align="right"> In order to obtain garnished nuts, you can either use the method listed above, or you can use a Garnish Compound via item application. You can get Garnish Compound via crushing Solidified Garnish Blocks, which we'll go over later. </p>
 
 <h3 align="left"> Sweetened Delicacies! </h3> 
 
 <img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/32e83b1a-8336-4d45-9d84-5ffe6bdab968">
 
-<p> Once you garnish your nuts, you can make multiple variations of them! You can coat your nuts in sugar, cover them in chocolate, or you can dip some honey on them! Each of these variations provides the consumer with increased saturation and nutrition. Sweetened nuts can be obtained via applying sugar, Chocolate Glazed nuts via using a spout with 250mb of Chocolate, and Honeyed nuts via using a spout with 250mb of Honey. </p>
+<p align="left"> Once you garnish your nuts, you can make multiple variations of them! You can coat your nuts in sugar, cover them in chocolate, or you can dip some honey on them! Each of these variations provides the consumer with increased saturation and nutrition. Sweetened nuts can be obtained via applying sugar, Chocolate Glazed nuts via using a spout with 250mb of Chocolate, and Honeyed nuts via using a spout with 250mb of Honey. </p>
+
+<h3 align="right"> Garnished Solidarity </h3>
+
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/5fe0557a-b404-4536-84f8-b30e51357b2e">
+
+<p align="right"> hi </p>
