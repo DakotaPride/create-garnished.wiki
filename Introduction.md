@@ -30,13 +30,11 @@
 
 <img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/32e83b1a-8336-4d45-9d84-5ffe6bdab968">
 
-<p> Once you garnish your nuts, you can make multiple variations of them! </p>
+<p> Once you garnish your nuts, you can make multiple variations of them! These variations provide the consumer with both increased saturation and nutritional values! </p>
 
 <p> Sweetened Nuts can be obtained via either applying or combining (in a crafting grid) Sugar onto a garnished nut. </p>
 <p> Chocolate Glazed Nuts can be obtained by providing a Spout with 250mb of Chocolate and placing a garnished nut underneath. </p>
 <p> Honeyed Nuts can be obtained by providing a Spout with 250mb of Honey and placing a garnished nut underneath. </p>
-
-<p> Each of these variations provides the consumer with increased saturation and nutrition. </p>
 
 <h3 align="right"> Salty Much? </h3>
 
