@@ -23,3 +23,10 @@
 <br>
 
 <p> In order to obtain garnished nuts, you can either use the method listed above, or you can use a Garnish Compound via item application. You can get Garnish Compound via crushing Solidified Garnish Blocks, which we'll go over later. </p>
+
+<br>
+<br>
+
+<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/32e83b1a-8336-4d45-9d84-5ffe6bdab968">
+
+<p> Once you garnish your nuts, you can make multiple variations of them! You can coat your nuts in sugar, cover them in chocolate, or you can dip some honey on them! </p>
