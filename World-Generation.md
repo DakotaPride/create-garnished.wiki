@@ -9,9 +9,6 @@
 <p> Providing a Millstone or a pair of Crushing Wheels an ungarnished nut (or a garnished nut) will give you 1-2 cracked nuts, which are used to replant and grow into more nut trees. These provide you with the specific nut that was planted, as opposed to the random drops of the other leaves. </p>
 
 <br>
-<br>
-<br>
-<br>
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/10d00020-e6e3-4d19-9ef4-9b5e69b040df">
 
