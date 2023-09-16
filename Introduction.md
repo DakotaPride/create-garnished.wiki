@@ -9,10 +9,13 @@
 <p> Providing a Millstone or a pair of Crushing Wheels an ungarnished nut (or a garnished nut) will give you 1-2 cracked nuts, which are used to replant and grow into more nut trees. These provide you with the specific nut that was planted, as opposed to the random drops of the other leaves. </p>
 
 <br>
+<br>
+<br>
+<br>
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/10d00020-e6e3-4d19-9ef4-9b5e69b040df">
 
-<p> The next step to creating a feast is to make sure your nuts taste better than they would ungarnished. But how? Well, you take 250mb of water, 2 wheat seeds (pumpkin, pumpkin seeds, beetroot seeds, melon seeds), and 1 sugar and you'll get 250mb of Liquid Garnish, which is the exact amount you need to use in order to garnish your nuts! </p>
+<p> The next step to creating a feast is to make sure your nuts taste better than they would ungarnished. But how? Well, you take 250mb of water, 2 wheat seeds (pumpkin, pumpkin seeds, beetroot seeds, melon seeds), and 1 sugar inside of a basin and mix it. You'll then get 250mb of Liquid Garnish, which is the exact amount you need to use in order to garnish your nuts! </p>
 
 <br>
 
