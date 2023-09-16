@@ -28,7 +28,7 @@
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/b8333401-59e2-4ab3-93f0-1e02ba8c4df2">
 
-<p> You also obtain salt in order to further enhance your factory, as well as create other foods! You can obtain Crushed Salt via giving Limestone to either a Millstone or a pair of Crushing Wheels, which will also give you a 10% of iron nuggets and zinc nuggets per Limestone. </p>
+<p> You can also obtain salt in order to further enhance your factory, as well as create other foods! You can obtain Crushed Salt via giving Limestone to either a Millstone or a pair of Crushing Wheels, which will also give you a 10% of iron nuggets and zinc nuggets per Limestone. </p>
 
 <p> After you obtain Crushed Salt, you will want to make an assembly line, as it needs to be pressed twice and then have flint applied to it in order to obtain a Salt Compound, which can be used in various recipes and will prove useful. </p>
 
