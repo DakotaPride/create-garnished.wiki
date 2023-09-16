@@ -33,21 +33,21 @@
 <p> Once you garnish your nuts, you can make multiple variations of them! </p>
 
 <ul>
- <li> 
-  <dt> <strong> Sweetened </strong> </dt>
-  <dd>  - Sugar [Item Application/Shapeless Crafting] </dd>
- </li>
- <li>
-  <dt> <strong> Chocolate Glazed </strong> </dt>
-  <dd>  - Chocolate [Spout] </dd>
- </li>
- <li>
-  <dt> <strong> Honeyed </strong> </dt>
-  <dd>  - Honey [Spout] </dd>
- </li>
+ <li> Sweetened </li>
+ <ul>
+  <li> Obtain via either applying Sugar to a garnished nut or combining Sugar with a garnished nut in a crafting grid. </li>
+ </ul>
+ <li> Chocolate Glazed </li>
+ <ul>
+  <li> Obtain via providing a spout with 250mb of Chocolate, and then place a garnished nut underneath in order to reap the benefits. </li>
+ </ul>
+ <li> Honeyed </li>
+ <ul>
+  <li> Obtain via providing a spout with 250mb of Honey, and then place a garnished nut underneath in order to reap the benefits. </li>
+ </ul>
 </ul>
 
-<p> Each of these variations provides the consumer with increased saturation and nutrition. Sweetened nuts can be obtained via applying sugar, Chocolate Glazed nuts via using a spout with 250mb of Chocolate, and Honeyed nuts via using a spout with 250mb of Honey. </p>
+<p> Each of these variations provides the consumer with increased saturation and nutrition. </p>
 
 <h3 align="right"> Salty Much? </h3>
 
