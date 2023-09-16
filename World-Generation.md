@@ -1,1 +1,27 @@
-(in progress)
+<h2> Introduction </h2>
+
+<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/314fe6c5-90e4-41a1-a093-20c110e6dcce">
+
+<p> Scattered around Plains biomes, you will occasionally find nuts on trees looking similar to Oak. In order to obtain regular, ungarnished nuts you will need to break these leaves. </p>
+
+<p> 1 out of the different variations of nuts will drop from it in their ungarnished/uncracked form. These are essential in reproduction as well, so you may want to save some before consumption! </p>
+
+<p> Providing a Millstone or a pair of Crushing Wheels an ungarnished nut (or a garnished nut) will give you 1-2 cracked nuts, which are used to replant and grow into more nut trees. These provide you with the specific nut that was planted, as opposed to the random drops of the other leaves. </p>
+
+<br>
+<br>
+<br>
+<br>
+
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/10d00020-e6e3-4d19-9ef4-9b5e69b040df">
+
+<p> The next step to creating a feast is to make sure your nuts taste better than they would ungarnished. But how? Well, you take 250mb of water, 2 wheat seeds (pumpkin, pumpkin seeds, beetroot seeds, melon seeds), and 1 sugar and you'll get 250mb of Liquid Garnish, which is the exact amount you need to use in order to garnish your nuts! </p>
+
+<br>
+
+<p> mb = milibuckets </p>
+<p> 1000mb = 1 bucket </p>
+
+<br>
+
+<p> In order to obtain garnished nuts, you can either use the method listed above, or you can use a Garnish Compound via item application. You can get Garnish Compound via crushing Solidified Garnish Blocks, which we'll go over later. </p>
