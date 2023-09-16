@@ -9,8 +9,6 @@
 <p> 1 out of the different variations of nuts will drop from it in their ungarnished/uncracked form. These are essential in reproduction as well, so you may want to save some before consumption! </p>
 
 <p> Providing a Millstone or a pair of Crushing Wheels an ungarnished nut (or a garnished nut) will give you 1-2 cracked nuts, which are used to replant and grow into more nut trees. These provide you with the specific nut that was planted, as opposed to the random drops of the other leaves. </p>
-
-<br>
 <br>
 
 <h3 align="right"> Preparing Your Kitchen! </h3>
@@ -20,8 +18,6 @@
 <p> The next step to creating a feast is to make sure your nuts taste better than they would ungarnished. But how? Well, you take 250mb of water, 2 wheat seeds (pumpkin, pumpkin seeds, beetroot seeds, melon seeds), and 1 sugar inside of a basin and mix it. You'll then get 250mb of Liquid Garnish, which is the exact amount you need to use in order to garnish your nuts! </p>
 
 <p> In order to obtain garnished nuts, you can either use the method listed above, or you can use a Garnish Compound via item application. You can get Garnish Compound via crushing Solidified Garnish Blocks, which we'll go over later. </p>
-
-<br>
 <br>
 
 <h3 align="left"> Sweetened Delicacies! </h3> 
