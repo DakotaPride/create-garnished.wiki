@@ -14,7 +14,15 @@
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/e74a5295-a4bc-4457-8e52-8a3da747947b">
 
-<p> The next step to creating a feast is to make sure your nuts taste better than they would ungarnished. But how? Well, you take 250mb of water, 2 wheat seeds (pumpkin, pumpkin seeds, beetroot seeds, melon seeds), and 1 sugar inside of a basin and mix it. You'll then get 250mb of Liquid Garnish, which is the exact amount you need to use in order to garnish your nuts! </p>
+<p> The next step to creating a feast is to make sure your nuts taste better than they would ungarnished. But how? An ingredient list can be found below </p>
+
+<ul>
+ <li> 1 Sugar </li>
+ <li> 2 Wheat Seeds [Pumpkin, Pumpkin Seeds, Beetroot Seeds, Melon Seeds] </li>
+ <li> 250mb Water </li>
+</ul>
+
+<p> You'll then get 250mb of Liquid Garnish, which is the exact amount you need to use in order to garnish your nuts! </p>
 
 <p> In order to obtain garnished nuts, you can either use the method listed above, or you can use a Garnish Compound via item application. You can get Garnish Compound via crushing Solidified Garnish Blocks, which we'll go over later. </p>
 
