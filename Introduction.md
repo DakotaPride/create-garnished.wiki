@@ -14,7 +14,7 @@
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/e74a5295-a4bc-4457-8e52-8a3da747947b">
 
-<p> The next step to creating a feast is to make sure your nuts taste better than they would ungarnished. But how? An ingredient list can be found below </p>
+<p> The next step to creating a feast is to make sure your nuts taste better than they would ungarnished. But how? Mix the following ingredients in a Heated Basin: </p>
 
 <ul>
  <li> 1 Sugar </li>
