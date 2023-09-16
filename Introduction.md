@@ -30,7 +30,24 @@
 
 <img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/32e83b1a-8336-4d45-9d84-5ffe6bdab968">
 
-<p> Once you garnish your nuts, you can make multiple variations of them! You can coat your nuts in sugar, cover them in chocolate, or you can dip some honey on them! Each of these variations provides the consumer with increased saturation and nutrition. Sweetened nuts can be obtained via applying sugar, Chocolate Glazed nuts via using a spout with 250mb of Chocolate, and Honeyed nuts via using a spout with 250mb of Honey. </p>
+<p> Once you garnish your nuts, you can make multiple variations of them! </p>
+
+<ul>
+ <li> 
+  <dt> <strong> Sweetened </strong> </dt>
+  <dd>  - Sugar [Item Application/Shapeless Crafting] </dd>
+ </li>
+ <li>
+  <dt> <strong> Chocolate Glazed </strong> </dt>
+  <dd>  - Chocolate [Spout] </dd>
+ </li>
+ <li>
+  <dt> <strong> Honeyed </strong> </dt>
+  <dd>  - Honey [Spout] </dd>
+ </li>
+</ul>
+
+<p> Each of these variations provides the consumer with increased saturation and nutrition. Sweetened nuts can be obtained via applying sugar, Chocolate Glazed nuts via using a spout with 250mb of Chocolate, and Honeyed nuts via using a spout with 250mb of Honey. </p>
 
 <h3 align="right"> Salty Much? </h3>
 
