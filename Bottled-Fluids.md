@@ -30,6 +30,10 @@
 
 <Img align="left" widht="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/4c72bb02-0670-49cf-8b4f-cd834e79e272"> 
 
+<p> In order to make <strong> Bitter Apple Cider</strong>, you need to apply a <strong> Cashew Apple </strong> onto a regular </strong> Apple Cider</strong>. </p>
+
+<p> In order to make <strong> Cryptic Apple Cider</strong>, apply any flower onto regular <strong> Apple Cider</strong>. </p>
+
 <h3 align="right"> My Nuts Are Stronger </h3>
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/4621af35-3502-4a4a-9d62-9a2e2274025e">
