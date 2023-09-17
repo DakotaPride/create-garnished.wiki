@@ -26,6 +26,9 @@
 
 <p> <strong> Cryptic Apple Cider </strong> provides the consumer with either <strong> Strength 3 </strong> or <strong> Slowness 3</strong>. </p>
 <br>
+<br>
+<br>
+<br>
 
 <p> In order to make <strong> Bitter Apple Cider</strong>, you need to apply a <strong> Cashew Apple </strong> onto a regular </strong> Apple Cider</strong>. </p>
 
