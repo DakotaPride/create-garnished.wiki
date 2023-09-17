@@ -48,7 +48,7 @@
 
 <p> Using your newly obtained <strong> Salt Compound</strong>, as well as <strong> 1 bucket of Liquid Garnish and 2 pieces of Wheat</strong>, you can compact these materials into a <strong> Solidified Garnish Block</strong>! This can be used as decoration, but be careful! It is a falling block, so while it may look sweet, it can be deceptive. </p>
 
-<p> It can also be given to a <strong> pair of Crushing Wheels</strong>, which yields <strong> 4 Garnish Compound with a 10% of an additional 2 Garnish Compound</strong>. These can then be used to create more <strong> Solidified Garnish Blocks </strong> by pressing the following ingredients into a<strong> Basin</strong>:</p>
+<p> It can also be given to a <strong> pair of Crushing Wheels</strong>, which yields <strong> 4 Garnish Compound with a 10% of an additional 2 Garnish Compound</strong>. More <strong> Solidified Garnish Blocks </strong>can be created by pressing the following ingredients in a <strong> Basin</strong>: </p>
 
 <ul>
  <li> <strong> 1 Garnish Compound </strong> </li>
