@@ -26,3 +26,9 @@
 <p> <strong> Bitter Apple Cider </strong> provides the consumer with <strong> Slowness 2 and Resistance 3</strong>. </p>
 
 <p> <strong> Cryptic Apple Cider </strong> provides the consumer with either <strong> Strength 3 </strong> or <strong> Slowness 3</strong>. </p>
+
+<h3 align="right"> My Nuts Are Stronger </h3>
+
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/4621af35-3502-4a4a-9d62-9a2e2274025e">
+
+<p> Along your journey, you may have obtained <strong> Peanuts</strong>, which can be used to make <strong> Peanut Oil</strong>. <strong> Peanut Oil </strong> has many uses, such as being bottled as a use of clearing Poison and being used as blaze burner fuel! </p>
