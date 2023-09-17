@@ -38,7 +38,7 @@
 
 <p> Along your journey, you may have obtained <strong> Peanuts</strong>, which can be used to make <strong> Peanut Oil</strong>. <strong> Peanut Oil </strong> has many uses, such as being bottled as a use of clearing <strong> Poison </strong> and being used as <strong> Blaze Burner Fuel</strong>! </p>
 
-<p> In order to produce <strong> Peanut Oil </strong> you will need to put the following ingredients into a <strong> Heated Basin: </strong> </p>
+<p> In order to produce <strong> Peanut Oil </strong> you will need to mix the following ingredients into a <strong> Heated Basin: </strong> </p>
 
 <ul>
  <li> <strong> 2 Ungarnished Peanuts </strong> </li>
