@@ -31,4 +31,10 @@
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/4621af35-3502-4a4a-9d62-9a2e2274025e">
 
-<p> Along your journey, you may have obtained <strong> Peanuts</strong>, which can be used to make <strong> Peanut Oil</strong>. <strong> Peanut Oil </strong> has many uses, such as being bottled as a use of clearing Poison and being used as blaze burner fuel! </p>
+<p> Along your journey, you may have obtained <strong> Peanuts</strong>, which can be used to make <strong> Peanut Oil</strong>. <strong> Peanut Oil </strong> has many uses, such as being bottled as a use of clearing <strong> Poison </strong> and being used as <strong> Blaze Burner Fuel</strong>! </p>
+
+<p> In order to produce <strong> Peanut Oil </strong> you will need to put the following ingredients into a <strong> Heated Basin: </strong> </p>
+
+<ul>
+ <li>  </li>
+</ul>
