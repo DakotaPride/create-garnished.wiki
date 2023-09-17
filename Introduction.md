@@ -58,4 +58,4 @@
  <li> <strong> 333mb Water </stong> </li>
 </ul>
 
-<p> The Garnish Compound is also used in the Garnished Meal recipe and a few other minor recipes that may be mentioned later on. </p>
+<p> The <strong> Garnish Compound </strong> is also used in the <strong> Garnished Meal </strong> recipe and a few other minor recipes that may be mentioned later on. </p>
