@@ -19,8 +19,10 @@
 
 <img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/11764fc6-d012-4678-a948-5bf1a5bf9aa5">
 
+<p> All <strong> Apple Cider </strong> cleanse the user of <strong> Withering</strong>. </p>
+
 <p> You can also create 2 other variations of <strong> Apple Cider </strong>, each providing benefits along with downsides. </p>
 
-<p> <strong> Bitter Apple Cider </strong> provides the consumer with <strong> Slowness 2 and Resistance 3</strong>, as well as the provided benefit mentioned earlier, clearing the user of <strong> Withering</strong>. </p>
+<p> <strong> Bitter Apple Cider </strong> provides the consumer with <strong> Slowness 2 and Resistance 3</strong>. </p>
 
-<p> <strong> Cryptic Apple Cider </strong> provides the consumer with either <strong> Strength 3 </strong> or <strong> Slowness 3</strong>, as well as the provided benefit mentioned earlier, clearing the user of <strong> Withering</strong>. </p>
+<p> <strong> Cryptic Apple Cider </strong> provides the consumer with either <strong> Strength 3 </strong> or <strong> Slowness 3</strong>. </p>
