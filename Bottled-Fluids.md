@@ -24,15 +24,12 @@
 
 <p> <strong> Bitter Apple Cider </strong> provides the consumer with <strong> Slowness 2 and Resistance 3</strong>. </p>
 
-<ul>
- <li> Applying a <strong> Cashew Apple </strong> to <strong> Apple Cider </strong> </li>
-</ul>
-
 <p> <strong> Cryptic Apple Cider </strong> provides the consumer with <strong> Strength 3 </strong> or <strong> Slowness 3</strong>. </p>
 
-<ul>
- <li> Applying Any Flower to <strong> Apple Cider </strong> </li>
-</ul>
+<p> <strong> Cryptic Apple Cider </strong> provides the consumer with either <strong> Strength 3 </strong> or <strong> Slowness 3</strong>. </p>
+
+<p> In order to make <strong> Cryptic Apple Cider</strong>, apply any flower onto regular <strong> Apple Cider</strong>. </p>
+<br>
 
 <h3 align="right"> My Nuts Are Stronger </h3>
 
