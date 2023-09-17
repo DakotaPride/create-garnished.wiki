@@ -27,7 +27,7 @@
  <li> Applying a <strong> Cashew Apple </strong> to <strong> Apple Cider </strong> </li>
 </ul>
 
-<p> <strong> Cryptic Apple Cider </strong> provides the consumer with either <strong> Strength 3 </strong> or <strong> Slowness 3</strong>. </p>
+<p> <strong> Cryptic Apple Cider </strong> provides the consumer with <strong> Strength 3 </strong> or <strong> Slowness 3</strong>. </p>
 
 <ul>
  <li> Applying Any Flower to <strong> Apple Cider </strong> </li>
