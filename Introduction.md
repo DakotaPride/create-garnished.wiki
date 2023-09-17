@@ -47,13 +47,7 @@
 
 <img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/5fe0557a-b404-4536-84f8-b30e51357b2e">
 
-<p> Using your newly obtained <strong> Salt Compound</strong>, as well as <strong> 1 bucket of Liquid Garnish and 2 pieces of Wheat</strong>, you can compact these materials into a <strong> Solidified Garnish Block</strong>! This can be used as decoration, but be careful! It is a falling block, so while it may look sweet, it can be deceptive. </p>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+<p> Using your newly obtained <strong> Salt Compound</strong>, as well as <strong> 1 bucket of Liquid Garnish and 2 pieces of Wheat</strong>, you can compact these materials into a <strong> Solidified Garnish Block</strong>! This can be used as decoration, but be careful! It is a falling block, so don't be easily fooled! </p>
 
 <p> It can also be given to a <strong> pair of Crushing Wheels</strong>, which yields <strong> 4 Garnish Compound with a 10% of an additional 2 Garnish Compound</strong>. More <strong> Solidified Garnish Blocks </strong>can be created by pressing the following ingredients in a <strong> Basin</strong>: </p>
 
