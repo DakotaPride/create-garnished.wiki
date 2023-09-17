@@ -41,7 +41,7 @@
 
 <p> You can also obtain <strong> Salt Compounds </strong> in order to further enhance your factory, as well as to create other foods! You can obtain <strong> Crushed Salt </strong> by giving <strong> Limestone </strong> to either a <strong> Millstone or a pair of Crushing Wheels</strong>, which will also give you 10% of <strong> Iron Nuggets or Zinc Nuggets per Limestone. </strong> </p>
 
-<p> After you obtain Crushed Salt, you will want to make an assembly line, as it needs to be pressed twice and then have flint applied to it in order to obtain a Salt Compound, which can be used in various recipes and will prove useful. </p>
+<p> After you obtain <strong> Crushed Salt</strong>, you will want to make an assembly line, as it needs to be pressed twice and then have <strong> Flint </strong> applied to it in order to obtain a <strong> Salt Compound</strong>, which can be used in various recipes and will prove useful. </p>
 
 <h3 align="left"> Garnished Solidarity </h3>
 
