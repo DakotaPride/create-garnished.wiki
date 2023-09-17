@@ -7,6 +7,7 @@
 <p> Scattered around Plains biomes, you will occasionally find nuts on trees looking similar to Oak. In order to obtain regular, <strong> Ungarnished Nuts </strong> you will need to break these leaves. </p>
 
 <p> 1 out of the different variations of nuts will drop from it in their <strong> Ungarnished/Uncracked </strong> form. These are essential in reproduction as well, so you may want to save some before consumption! </p>
+<br>
 
 <p> Providing a <strong> Millstone or a pair of Crushing Wheels </strong> an <strong> Ungarnished Nut (or a garnished nut) </strong> will give you 1-2 <strong> Cracked Nuts</strong>, which are used to replant and grow into more nut trees. These provide you with the specific nut that was planted, as opposed to the random drops of the other leaves. </p>
 
