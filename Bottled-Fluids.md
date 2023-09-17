@@ -26,8 +26,7 @@
 <p> <strong> Bitter Apple Cider </strong> provides the consumer with <strong> Slowness 2 and Resistance 3</strong>. </p>
 
 <p> <strong> Cryptic Apple Cider </strong> provides the consumer with either <strong> Strength 3 </strong> or <strong> Slowness 3</strong>. </p>
-
-<h3> </h3>
+<br>
 
 <Img align="left" widht="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/4c72bb02-0670-49cf-8b4f-cd834e79e272"> 
 
