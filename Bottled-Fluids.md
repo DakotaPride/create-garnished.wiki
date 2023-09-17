@@ -27,6 +27,10 @@
 
 <p> <strong> Cryptic Apple Cider </strong> provides the consumer with either <strong> Strength 3 </strong> or <strong> Slowness 3</strong>. </p>
 
+<h3> </h3>
+
+<Img align="left" widht="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/4c72bb02-0670-49cf-8b4f-cd834e79e272"> 
+
 <h3 align="right"> My Nuts Are Stronger </h3>
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/4621af35-3502-4a4a-9d62-9a2e2274025e">
