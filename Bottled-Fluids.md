@@ -28,16 +28,9 @@
 <p> <strong> Cryptic Apple Cider </strong> provides the consumer with either <strong> Strength 3 </strong> or <strong> Slowness 3</strong>. </p>
 <br>
 
-<Img align="left" widht="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/4c72bb02-0670-49cf-8b4f-cd834e79e272"> 
-
 <p> In order to make <strong> Bitter Apple Cider</strong>, you need to apply a <strong> Cashew Apple </strong> onto a regular </strong> Apple Cider</strong>. </p>
 
 <p> In order to make <strong> Cryptic Apple Cider</strong>, apply any flower onto regular <strong> Apple Cider</strong>. </p>
-<br>
-<br>
-<br>
-<br>
-<br>
 
 <h3 align="right"> My Nuts Are Stronger </h3>
 
