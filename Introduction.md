@@ -4,7 +4,7 @@
 
 <img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/314fe6c5-90e4-41a1-a093-20c110e6dcce">
 
-<p> Scattered around Plains biomes, you will occasionally find nuts on trees looking similar to Oak. In order to obtain regular, <strong> Ungarnished Nuts </strong> you will need to break these leaves. </p>
+<p> Scattered around Plains biomes, you will occasionally find nuts on trees looking similar to Oak. To obtain regular, <strong> Ungarnished Nuts </strong> you will need to break these leaves. </p>
 
 <p> 1 out of the different variations of nuts will drop from it in their <strong> Ungarnished/Uncracked </strong> form. These are essential in reproduction as well, so you may want to save some before consumption! </p>
 <br>
@@ -23,9 +23,9 @@
  <li> <strong> 250mb Water </strong> </li>
 </ul>
 
-<p> You'll then get <strong> 250mb of Liquid Garnish</strong>, which is the exact amount you need to use in order to garnish your nuts! </p>
+<p> You'll then get <strong> 250mb of Liquid Garnish</strong>, which is the exact amount you need to use to garnish your nuts! </p>
 
-<p> In order to obtain <strong> Garnished Nuts</strong>, you can either use the method listed above, or you can use a <strong> Garnish Compound </strong> via item application. You can get <strong> Garnish Compound </strong> via crushing <strong> Solidified Garnish Blocks</strong>, which we'll go over later. </p>
+<p> To obtain <strong> Garnished Nuts</strong>, you can either use the method listed above, or you can use a <strong> Garnish Compound </strong> via item application. You can get <strong> Garnish Compound </strong> via crushing <strong> Solidified Garnish Blocks</strong>, which we'll go over later. </p>
 
 <h3 align="left"> Sweetened Delicacies! </h3> 
 
@@ -39,15 +39,15 @@
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/b8333401-59e2-4ab3-93f0-1e02ba8c4df2">
 
-<p> You can also obtain <strong> Salt Compounds </strong> in order to further enhance your factory, as well as to create other foods! You can obtain <strong> Crushed Salt </strong> by giving <strong> Limestone </strong> to either a <strong> Millstone or a pair of Crushing Wheels</strong>, which will also give you 10% of <strong> Iron Nuggets or Zinc Nuggets per Limestone. </strong> </p>
+<p> You can also obtain <strong> Salt Compounds </strong> to further enhance your factory, as well as to create other foods! You can obtain <strong> Crushed Salt </strong> by giving <strong> Limestone </strong> to either a <strong> Millstone or a pair of Crushing Wheels</strong>, which will also give you 10% of <strong> Iron Nuggets or Zinc Nuggets per Limestone. </strong> </p>
 
-<p> After you obtain <strong> Crushed Salt</strong>, you will want to make an assembly line, as it needs to be pressed twice and then have <strong> Flint </strong> applied to it in order to obtain a <strong> Salt Compound</strong>, which can be used in various recipes and will prove useful. </p>
+<p> After you obtain <strong> Crushed Salt</strong>, you will want to make an assembly line, as it needs to be pressed twice and then have <strong> Flint </strong> applied to it to obtain a <strong> Salt Compound</strong>, which can be used in various recipes and will prove useful. </p>
 
 <h3 align="left"> Garnished Solidarity </h3>
 
 <img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/5fe0557a-b404-4536-84f8-b30e51357b2e">
 
-<p> Using your newly obtained <strong> Salt Compound</strong>, as well as <strong> 1 bucket of Liquid Garnish and 2 pieces of Wheat</strong>, you can compact these materials into a <strong> Solidified Garnish Block</strong>! It could be decoration but acts like sand, so be careful! </p>
+<p> Using your <strong> Salt Compound</strong>, <strong> 1 bucket of Liquid Garnish, and 2 pieces of Wheat</strong>, you can compact these materials into a <strong> Solidified Garnish Block</strong>! It could be decoration but acts like sand, so be careful! </p>
 
 <p> It can be given to a <strong> pair of Crushing Wheels</strong>, yielding <strong> 4 Garnish Compound with a 10% chance of 2 additional <strong> Garnish Compound</strong>. <strong> Solidified Garnish Blocks </strong>can be created by pressing the below ingredients in a <strong> Basin</strong>: </p>
 
