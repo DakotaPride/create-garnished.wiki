@@ -51,8 +51,10 @@
 <p> It can also be given to a <strong> pair of Crushing Wheels</strong>, which yields <strong> 4 Garnish Compound with a 10% of an additional 2 Garnish Compound</strong>. These can then be used to create more <strong> Solidified Garnish Blocks </strong> by pressing the following ingredients into a<strong> Basin</strong>:</p>
 
 <ul>
- <li></li>
- <li></li>
+ <li> <strong> 1 Garnish Compound </strong> </li>
+ <li> <strong> 1 Salt Compound </strong> </li>
+ <li> <strong> 2 Sugar </strong> </li>
+ <li> <strong> 333mb Water </stong> </li>
 </ul>
 
-<p> The Garnish Compound is also used in the Garnished Meal recipe. </p>
+<p> The Garnish Compound is also used in the Garnished Meal recipe and a few other minor recipes that may be mentioned later on. </p>
