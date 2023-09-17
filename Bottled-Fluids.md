@@ -36,5 +36,7 @@
 <p> In order to produce <strong> Peanut Oil </strong> you will need to put the following ingredients into a <strong> Heated Basin: </strong> </p>
 
 <ul>
- <li>  </li>
+ <li> <strong> 2 Ungarnished Peanuts </strong> </li>
+ <li> <strong> 2 Powdered Garnish </strong> </li>
+ <li> <strong> 250mb Water </strong> </li>
 </ul>
