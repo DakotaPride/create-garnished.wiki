@@ -33,6 +33,7 @@
 <p> In order to make <strong> Bitter Apple Cider</strong>, you need to apply a <strong> Cashew Apple </strong> onto a regular </strong> Apple Cider</strong>. </p>
 
 <p> In order to make <strong> Cryptic Apple Cider</strong>, apply any flower onto regular <strong> Apple Cider</strong>. </p>
+<br>
 
 <h3 align="right"> My Nuts Are Stronger </h3>
 
