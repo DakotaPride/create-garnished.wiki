@@ -4,7 +4,7 @@
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/d30c3a09-317c-4617-a009-d38af603241a">
 
-<p> <strong> Apple Cider </strong> is a fluid that can be bottled and drank to give the consumer additional benefits, mostly alongside some negative effects, as well as cleanse the user of <strong> Withering </strong> upon consumption for all variations. </p>
+<p> <strong> Apple Cider </strong> is a fluid that can be bottled and drank to cleanse the user of <strong> Withering </strong> upon consumption for all variations. </p>
 
 <p> You can make regular <strong> Apple Cider </strong> by mixing the following ingredients in a <strong> Heated Basin</strong>: </p>
 
@@ -19,18 +19,19 @@
 
 <img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/11764fc6-d012-4678-a948-5bf1a5bf9aa5">
 
-<p> All <strong> Apple Cider </strong> cleanse the user of <strong> Withering</strong>. </p>
-
 <p> You can also create 2 other variations of <strong> Apple Cider </strong>, each providing benefits along with downsides. </p>
 
 <p> <strong> Bitter Apple Cider </strong> provides the consumer with <strong> Slowness 2 and Resistance 3</strong>. </p>
 
+<ul>
+ <li> Applying a <strong> Cashew Apple </strong> to Regular <strong> Apple Cider </strong> </li>
+</ul>
+
 <p> <strong> Cryptic Apple Cider </strong> provides the consumer with either <strong> Strength 3 </strong> or <strong> Slowness 3</strong>. </p>
-<br>
 
-<p> In order to make <strong> Bitter Apple Cider</strong>, you need to apply a <strong> Cashew Apple </strong> onto a regular </strong> Apple Cider</strong>. </p>
-
-<p> In order to make <strong> Cryptic Apple Cider</strong>, apply any flower onto regular <strong> Apple Cider</strong>. </p>
+<ul>
+ <li> Applying Any Flower to Regular <strong> Apple Cider </strong> </li>
+</ul>
 
 <h3 align="right"> My Nuts Are Stronger </h3>
 
