@@ -53,3 +53,7 @@
 <img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/719928e1-b885-4bef-8b18-9b49a1709790">
 
 <p> <strong> Liquid Garnish </strong> can be made by mixing 1 of any Seed (or Pumpkin), 1 piece of Sugar, and 250mb of Water in a heated basin. It can be used to garnish any nut (and sweet berries) in order to produce early-game garnishing. It can also be used to make <strong> Solidified Garnish Blocks</strong>, which can be made by compacting 1000mb of Liquid Garnish, 1 Salt Compound, and 2 pieces of Wheat. </p>
+
+<h3 align="right"> Raise a Glass! </h3>
+
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/ba31dd89-5da2-400f-b0e9-4accc30fee88">
