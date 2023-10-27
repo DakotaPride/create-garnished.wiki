@@ -59,3 +59,5 @@
 <h3 align="right"> Raise a Glass! </h3>
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/ba31dd89-5da2-400f-b0e9-4accc30fee88">
+
+<p> <strong> Cashew Mixture </strong> liquid can be made by compacting 2 Ungarnished Cashews and 2 Cashew Apples in a heated basin. You can then make <strong> Bottled Fermented Cashew Mixture </strong> by utilizing an assembly line. </p>
