@@ -60,4 +60,9 @@
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/ba31dd89-5da2-400f-b0e9-4accc30fee88">
 
-<p> <strong> Cashew Mixture </strong> liquid can be made by compacting 2 Ungarnished Cashews and 2 Cashew Apples in a heated basin. You can then make <strong> Bottled Fermented Cashew Mixture </strong> by utilizing an assembly line. </p>
+<p> <strong> Cashew Mixture </strong> liquid can be made by compacting 2 Ungarnished Cashews and 2 Cashew Apples in a heated basin. You can then make <strong> Bottled Fermented Cashew Mixture </strong> by utilizing an assembly line. The steps can be found below: </p>
+
+<ul>
+ <li> <strong> Fill an Empty Glass Bottle with 100mb of Cashew Mixture (liquid) </strong> </li>
+ <li> <strong> Apply Cinder Flour </strong> </li>
+</ul>
