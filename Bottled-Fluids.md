@@ -66,3 +66,5 @@
  <li> <strong> Fill an Empty Glass Bottle with 100mb of Cashew Mixture (liquid) </strong> </li>
  <li> <strong> Apply Cinder Flour </strong> </li>
 </ul>
+
+<p> However, you may not want to use this as a reliable food source, as it does have a 5% chance to give you Nausea 3. But, it also has a 5% chance to give you Resistance 3. </p>
