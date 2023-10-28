@@ -2,7 +2,7 @@
 
 <h3 align="left"> World of Nuts </h3>
 
-<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/314fe6c5-90e4-41a1-a093-20c110e6dcce">
+<img align="left" width="640" height="360" src="https://user-images.githubusercontent.com/82760983/278708238-0a42b471-7603-4f10-83c6-9791c67904ae.png">
 
 <p> Scattered around Plains biomes, you will occasionally find nuts on trees looking similar to Oak. To obtain regular, <strong> Ungarnished Nuts </strong> you will need to break these leaves. </p>
 
