@@ -1,5 +1,3 @@
-<h2> Introduction </h2>
-
 <h3 align="left"> World of Nuts </h3>
 
 <img align="left" width="640" height="360" src="https://user-images.githubusercontent.com/82760983/278708238-0a42b471-7603-4f10-83c6-9791c67904ae.png">
