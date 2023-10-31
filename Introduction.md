@@ -57,3 +57,9 @@
 </ul>
 
 <p> The <strong> Garnish Compound </strong> is also used in the <strong> Garnished Meal </strong> recipe and a few other minor recipes that may be mentioned later on. </p>
+
+<h3 align="right"> Mixing it up! </h3>
+
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/9e28b122-e6d4-40cb-bae0-1633c7cb48be">
+
+<p> Using 2 of any <strong> Garnished Nut </strong> and any berry item (such as Sweet Berries or Glow Berries) in a crafting grid will grant you with 1 <strong> Nut Mix</strong>! </p>
