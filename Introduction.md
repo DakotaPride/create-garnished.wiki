@@ -62,4 +62,10 @@
 
 <img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/9e28b122-e6d4-40cb-bae0-1633c7cb48be">
 
-<p> Using 2 of any <strong> Garnished Nut </strong> and any berry item (such as Sweet Berries or Glow Berries) in a crafting grid will grant you with 1 <strong> Nut Mix</strong>! </p>
+<p> Using 2 of any <strong> Garnished Nut </strong> and any berry item (such as Sweet Berries or Glow Berries) in a crafting grid will grant you 1 <strong> Nut Mix</strong>! You can "upgrade" your nut mixes, similar to how you make different variants of regular nuts! </p>
+
+<p> To make a <strong> Sweetened Nut Mix</strong>, you can either use two nuts that have already been sweetened and combine them with any berry, or you can combine a regular Nut Mix with 2x Sugar. </p>
+
+<p> To make a <strong> Honeyed Nut Mix</strong>, you can either use two nuts that have already been covered in honey and combine them with any berry, or you can cover a regular Nut Mix with the same amount of Honey! </p>
+
+<p> To make a <strong> Chocolate Glazed Nut Mix</strong>, you can either use two nuts that have already been covered in chocolate and combine them with any berry, or you can cover a regular Nut Mix with the same amount of Chocolate! </p>
