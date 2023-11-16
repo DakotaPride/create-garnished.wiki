@@ -1,3 +1,23 @@
+<h2> Fluid Interactions </h2>
+<h3 align="right"> Placeholder </h3>
+
+<img align="right" width="640" height="360" src="">
+
+<p> Here is where fluid interactions will be documented! This page will receive an update (or updates) soon! </p>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 <h2> Bottled Fluids </h3>
 
 <h3 align="right"> Classical Drinks </h3>
