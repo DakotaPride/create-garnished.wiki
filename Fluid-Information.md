@@ -1,22 +1,18 @@
 <h2> Fluid Interactions </h2>
-<h3 align="right"> Placeholder </h3>
+<h3 align="right"> Overview </h3>
 
-<img align="right" width="640" height="360" src="">
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/3f73b636-4ad9-40ee-92bd-c15cef1a043f">
 
-<p> Here is where fluid interactions will be documented! This page will receive an update (or updates) soon! </p>
+<p> There are 11 different fluid interactions! </p>
 
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+<h4> <strong> Developer Comment </strong> Cashew Mixture turning into End Stone when touching lava is a feature that is being introduced in v1.3 </h4>
+<p> The 4, base liquids can be turned from Liquefied Garnish, Apple Cider, Peanut Oil, and Cashew Mixture into Calcite, Ochrum, Dripstone, and End Stone respectively! </p>
+
+<p> In v1.3, 7 new liquids were added! Each of them being a coloured variant of Liquefied Mastic Resin, they provide unique blocks upon interacting with lava. </p>
+
+<p> Regular Liquefied Mastic Resin (without an added colour) will provide Tuff. The red variant will provide Crimsite, the orange variant will provide Terracotta, the green variant will provide Veridium, and the blue variant will provide Asurine. </p>
+
+<p> The yellow variant, however, will provide a stone type introduced by Garnished, Carnotite! The purple variant will also produce a stone type introduced by Garnished, Abyssal Stone! Carnotite can be used to make Unstable Stone, which you get by applying Volatile Dust onto any Carnotite block variant. Volatile Dust can be obtained by crushing either Abyssal Stone or Unstable Stone. </p>
 
 <h2> Bottled Fluids </h3>
 
