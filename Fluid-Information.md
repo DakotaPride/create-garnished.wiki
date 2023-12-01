@@ -64,23 +64,18 @@
  <li> <strong> 250mb Water </strong> </li>
 </ul>
 
-<h3 align="left"> Sweet! </h3>
+<h3 align="left"> Raise a Glass! </h3>
 
-<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/719928e1-b885-4bef-8b18-9b49a1709790">
+<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/ba31dd89-5da2-400f-b0e9-4accc30fee88">
 
-<p> <strong> Liquid Garnish </strong> can be made by mixing 1 of any Seed (or Pumpkin), 1 piece of Sugar, and 250mb of Water in a heated basin. It can be used to garnish any nut (and sweet berries) in order to produce early-game garnishing. It can also be used to make <strong> Solidified Garnish Blocks</strong>, which can be made by compacting 1000mb of Liquid Garnish, 1 Salt Compound, and 2 pieces of Wheat. </p>
-
-<br>
-
-<h3 align="right"> Raise a Glass! </h3>
-
-<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/ba31dd89-5da2-400f-b0e9-4accc30fee88">
-
-<p> <strong> Cashew Mixture </strong> liquid can be made by compacting 2 Ungarnished Cashews and 2 Cashew Apples in a heated basin. You can then make <strong> Bottled Fermented Cashew Mixture </strong> by utilizing an assembly line. The steps can be found below: </p>
-
-<ul>
- <li> <strong> Fill an Empty Glass Bottle with 100mb of Cashew Mixture (liquid) </strong> </li>
- <li> <strong> Apply Cinder Flour </strong> </li>
-</ul>
+<p> <strong> Cashew Mixture </strong> liquid can be made by compacting 2 Ungarnished Cashews and 2 Cashew Apples in a heated basin. You can then make <strong> Bottled Fermented Cashew Mixture </strong> by utilizing an assembly line. To obtain this drink, you must first, fill an Empty Glass Bottle with 100mb of Cashew Mixture (liquid). Then, apply Cinder Flour to the provided item. </p>
 
 <p> However, you may not want to use this as a reliable food source, as it does have a 5% chance to give you Nausea 3. But, it also has a 5% chance to give you Resistance 3. </p>
+
+<h2> Other Fluids </h2>
+
+<h3 align="right"> Sweet! </h3>
+
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/719928e1-b885-4bef-8b18-9b49a1709790">
+
+<p> <strong> Liquid Garnish </strong> can be made by mixing 1 of any Seed (or Pumpkin), 1 piece of Sugar, and 250mb of Water in a heated basin. It can be used to garnish any nut (and sweet berries) in order to produce early-game garnishing. It can also be used to make <strong> Solidified Garnish Blocks</strong>, which can be made by compacting 1000mb of Liquid Garnish, 1 Salt Compound, and 2 pieces of Wheat. </p>
