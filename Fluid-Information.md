@@ -1,7 +1,7 @@
 <h2> Fluid Interactions </h2>
 <h3 align="right"> Overview </h3>
 
-<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/3f73b636-4ad9-40ee-92bd-c15cef1a043f">
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/fluids/interactions/overview.png">
 
 <p> There are 11 different fluid interactions! </p>
 
