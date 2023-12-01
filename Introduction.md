@@ -1,6 +1,6 @@
 <h3 align="left"> World of Nuts </h3>
 
-<img align="left" width="640" height="360" src="https://user-images.githubusercontent.com/82760983/278708238-0a42b471-7603-4f10-83c6-9791c67904ae.png">
+<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/introduction/improved_nut_trees.png" alt="Nut Trees">
 
 <p> Scattered around Plains biomes, you will occasionally find nuts on trees looking similar to Oak. To obtain regular, <strong> Ungarnished Nuts </strong> you will need to break these leaves. </p>
 
@@ -11,7 +11,7 @@
 
 <h3 align="right"> Preparing Your Kitchen! </h3>
 
-<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/e74a5295-a4bc-4457-8e52-8a3da747947b">
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/introduction/garnish_recipe.png" alt="Liquid Garnish Recipe">
 
 <p> The next step to creating a feast is to make sure your nuts taste better than they would ungarnished. But how? Mix the following ingredients in a Heated Basin: </p>
 
@@ -27,7 +27,7 @@
 
 <h3 align="left"> Sweetened Delicacies! </h3> 
 
-<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/32e83b1a-8336-4d45-9d84-5ffe6bdab968">
+<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/introduction/nut_variants.png" alt="Sweetened, Chololate Glazed, & Honeyed Nuts">
 
 <p> <strong> Sweetened Nuts </strong> can be obtained via either applying or combining (in a crafting grid) <strong> Sugar </strong> onto a <strong> Garnished Nut </strong>. </p>
 <p> <strong> Chocolate Glazed Nuts </strong> can be obtained by providing a <strong> Spout with 250mb of Chocolate </strong> and placing a <strong> Garnished Nut </strong> underneath. </p>
@@ -35,7 +35,7 @@
 
 <h3 align="right"> Salty Much? </h3>
 
-<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/b8333401-59e2-4ab3-93f0-1e02ba8c4df2">
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/introduction/salt.png" alt="Salt Compound">
 
 <p> You can also obtain <strong> Salt Compounds </strong> to further enhance your factory, as well as to create other foods! You can obtain <strong> Crushed Salt </strong> by giving <strong> Limestone </strong> to either a <strong> Millstone or a pair of Crushing Wheels</strong>, which will also give you 10% of <strong> Iron Nuggets or Zinc Nuggets per Limestone. </strong> </p>
 
@@ -43,7 +43,7 @@
 
 <h3 align="left"> Garnished Solidarity </h3>
 
-<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/5fe0557a-b404-4536-84f8-b30e51357b2e">
+<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/introduction/garnish_blocks.png" alt="Solidified Garnish Blocks">
 
 <p> Using your <strong> Salt Compound</strong>, <strong> 1 bucket of Liquid Garnish, and 2 pieces of Wheat</strong>, you can compact these materials into a <strong> Solidified Garnish Block</strong>! It could be decoration but acts like sand, so be careful! </p>
 
@@ -60,7 +60,7 @@
 
 <h3 align="right"> Mixing it up! </h3>
 
-<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/9e28b122-e6d4-40cb-bae0-1633c7cb48be">
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/introduction/nut_mixes.png" alt="Nut Mix">
 
 <p> Using 2 of any <strong> Garnished Nut </strong> and any berry item (such as Sweet Berries or Glow Berries) in a crafting grid will grant you 1 <strong> Nut Mix</strong>! You can "upgrade" your nut mixes, similar to how you make different variants of regular nuts! </p>
 
