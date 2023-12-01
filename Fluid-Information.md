@@ -1,7 +1,7 @@
 <h2> Fluid Interactions </h2>
 <h3 align="right"> Overview </h3>
 
-<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/fluids/interactions/overview.png">
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/fluids/interactions/overview.png" alt="Fluid Interactions Overview">
 
 <p> There are 11 different fluid interactions! </p>
 
@@ -18,7 +18,7 @@
 
 <h3 align="right"> Classical Drinks </h3>
 
-<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/d30c3a09-317c-4617-a009-d38af603241a">
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/fluids/bottled/apple_cider_tank.png" alt="Apple Cider in a Fluid Tank">
 
 <p> <strong> Apple Cider </strong> is a fluid that can be bottled and drank to cleanse the user of <strong> Withering </strong> upon consumption for all variations. </p>
 
@@ -34,7 +34,7 @@
 
 <h3 align="left"> Functional Cider </h3>
 
-<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/11764fc6-d012-4678-a948-5bf1a5bf9aa5">
+<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/fluids/bottled/apple_cider_variants.png" alt="Bottled Apple Cider Variants">
 
 <p> You can create 2 other variations of <strong> Apple Cider </strong>, providing benefits along with downsides. </p>
 
@@ -52,7 +52,7 @@
 
 <h3 align="right"> My Nuts Are Stronger </h3>
 
-<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/4621af35-3502-4a4a-9d62-9a2e2274025e">
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/fluids/bottled/peanut_oil_steam_engine.png" alt="Steam Engine Powered by Peanut Oil">
 
 <p> Along your journey, you may have obtained <strong> Peanuts</strong>, which can be used to make <strong> Peanut Oil</strong>. <strong> Peanut Oil </strong> has many uses, such as being bottled as a use of clearing <strong> Poison </strong> and being used as <strong> Blaze Burner Fuel</strong>! </p>
 
@@ -66,7 +66,7 @@
 
 <h3 align="left"> Raise a Glass! </h3>
 
-<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/ba31dd89-5da2-400f-b0e9-4accc30fee88">
+<img align="left" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/fluids/bottled/cashew_mixture.png" alt="Cashew Mixture on the Floor">
 
 <p> <strong> Cashew Mixture </strong> liquid can be made by compacting 2 Ungarnished Cashews and 2 Cashew Apples in a heated basin. You can then make <strong> Bottled Fermented Cashew Mixture </strong> by utilizing an assembly line. To obtain this drink, you must first, fill an Empty Glass Bottle with 100mb of Cashew Mixture (liquid). Then, apply Cinder Flour to the provided item. </p>
 
@@ -76,6 +76,6 @@
 
 <h3 align="right"> Sweet! </h3>
 
-<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/assets/82760983/719928e1-b885-4bef-8b18-9b49a1709790">
+<img align="right" width="640" height="360" src="https://github.com/DakotaPride/create-garnished/blob/wiki/images/fluids/other/liquid_garnish.png" alt="Liquid Garnish">
 
 <p> <strong> Liquid Garnish </strong> can be made by mixing 1 of any Seed (or Pumpkin), 1 piece of Sugar, and 250mb of Water in a heated basin. It can be used to garnish any nut (and sweet berries) in order to produce early-game garnishing. It can also be used to make <strong> Solidified Garnish Blocks</strong>, which can be made by compacting 1000mb of Liquid Garnish, 1 Salt Compound, and 2 pieces of Wheat. </p>
