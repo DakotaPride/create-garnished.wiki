@@ -5,8 +5,9 @@
 <h2> Foods </h2>
 
 <h3> Unarnished Nuts </h3>
-
-###### Grouped Foods: Unarnished Peanuts, Unarnished Walnuts, Unarnished Almonds, Unarnished Pecans, Unarnished Macadamias, Unarnished Hazelnuts, Unarnished Cashews, Unarnished Pistachios
+<sup> Grouped Foods: Unarnished Peanuts, Unarnished Walnuts, Unarnished Almonds, Unarnished Pecans, Unarnished Macadamias, Unarnished Hazelnuts, Unarnished Cashews, Unarnished Pistachios </sup>
+<br>
+<br>
 
 <p> This food group provides 1 nutrition and 0.1 saturation. It also provides Nausea 1 for 12 seconds upon consumption. </p>
 
