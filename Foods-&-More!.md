@@ -1,4 +1,4 @@
-<p> <strong> Some information before reading this page is that on most browsers you can do ctrl+f to locate certain words or phrases. This is a longer page, so I highly recommend utilizing this. </strong> </p>
+<p> <strong> Some information before reading this page is that on most browsers you can do ctrl+f to locate certain words or phrases. This is going to be a longer page, so I highly recommend utilizing this. </strong> </p>
 
 <p> <strong> Something else to note is that certain foods have been grouped together, as they provide the same nutrition, saturation, or effects. Do also keep in mind that saturation values should be taken with a grain of salt, as they may reflect differently in-game. Do also remember that every 2 nutrition is one drumstick, meaning 20 nutrition is equal to one full hunger bar. </strong> </p>
 
