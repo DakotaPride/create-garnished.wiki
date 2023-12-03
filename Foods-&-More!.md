@@ -84,18 +84,18 @@
 
 <p> To determine whether or not the given Melted Cinder Flour nut has an effect, you can refer to the tooltip provided. If it does, then it will have a similar look/similar text to the image on the right. If the given Melted Cinder Flour nut <strong> does not </strong> have an effect, then the text on the right will not include the "Available Effect" line. </p>
 
-<p> The Melted Cinder Flour Peanut provides Slowness and Invisibility for 1 and a half minutes upon consumption. </p>
+<p> The Melted Cinder Flour Peanut (with effect) provides Slowness and Invisibility for 1 and a half minutes upon consumption. </p>
 
-<p> The Melted Cinder Flour Walnut provides Strength for 1 and a half minutes upon consumption. </p>
+<p> The Melted Cinder Flour Walnut (with effect) provides Strength for 1 and a half minutes upon consumption. </p>
 
-<p> The Melted Cinder Flour Almond provides Haste for 1 and a half minutes upon consumption. </p>
+<p> The Melted Cinder Flour Almond (with effect) provides Haste for 1 and a half minutes upon consumption. </p>
 
-<p> The Melted Cinder Flour Pecan provides Resistance for 1 and a half minutes upon consumption. </p>
+<p> The Melted Cinder Flour Pecan (with effect) provides Resistance for 1 and a half minutes upon consumption. </p>
 
-<p> The Melted Cinder Flour Macadamia provides Fire Resistance for 1 and a half minutes upon consumption. </p>
+<p> The Melted Cinder Flour Macadamia (with effect) provides Fire Resistance for 1 and a half minutes upon consumption. </p>
 
-<p> The Melted Cinder Flour Hazelnut provides Speed 2 for 1 and a half minutes upon consumption. </p>
+<p> The Melted Cinder Flour Hazelnut (with effect) provides Speed 2 for 1 and a half minutes upon consumption. </p>
 
-<p> The Melted Cinder Flour Cashew provides Speed for 1 and a half minutes upon consumption. </p>
+<p> The Melted Cinder Flour Cashew (with effect) provides Speed for 1 and a half minutes upon consumption. </p>
 
-<p> The Melted Cinder Flour Pistachio provides Night Vision for 1 and a half minutes upon consumption. </p>
+<p> The Melted Cinder Flour Pistachio (with effect) provides Night Vision for 1 and a half minutes upon consumption. </p>
