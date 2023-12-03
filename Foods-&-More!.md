@@ -38,12 +38,17 @@
 - Cinder Flour Macadamias
 - Cinder Flour Hazelnuts
 - Cinder Flour Cashews
-- Cinder Flour Pistachios 
+- Cinder Flour Pistachios
+- Bitter Almond
 
 </details>
 </details>
 
 <p> This food group provides 4 nutrition and 0.2 saturation. This group of food does not provide any additional effects. </p>
+
+<p> The Cinder Flour [Peanuts, Walnuts, Almonds, Pecans, Macadamias, Hazelnuts, Cashews, Pistachios] don't provide any buff or debuff, but are required to progress onto stronger, more nutritional foods. </p>
+
+<p> The Bitter Almond, on the surface, looks just like a regular almond. The only key difference is that it has a slight magenta colouring. This food provides the consumer with Poison, but is used to make other foods. </p>
 
 <h2> Melted Cinder Flour Nuts </h2>
 <details> <summary> Grouped Foods </summary> 
