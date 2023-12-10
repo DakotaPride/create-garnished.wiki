@@ -176,3 +176,58 @@
 </details>
 
 <p> This food group provides 4 nutrition and 0.3 saturation. This group of food does not provide any additional effects. </p>
+
+<p> The Blackstone variant can be used to brew Potions of Blindness. </p>
+
+<p> The Basalt variant can be used to brew Potions of Weakness. </p>
+
+<p> The Scoria variant can be used to brew Potions of Poison. </p>
+
+<p> The Scorchia variant can be used to brew Potions of Slowness. </p>
+
+<h2> Venerable Delicacies </h2>
+<details> <summary> Grouped Foods </summary>
+
+- Venerable Delicacy (Red)
+- Venerable Delicacy (Orange)
+- Venerable Delicacy (Yellow)
+- Venerable Delicacy (Green)
+- Venerable Delicacy (Blue)
+- Venerable Delicacy (Purple)
+
+</details>
+
+<p> This food group provides 8 nutrition and 0.4 saturation. This group of food does not provide any additional effects. </p>
+
+<h2> Mastic Covered Slime Drops </h2>
+<details> <summary> Grouped Foods </summary>
+
+- Mastic Covered Slime Drop (Red)
+- Mastic Covered Slime Drop (Orange)
+- Mastic Covered Slime Drop (Yellow)
+- Mastic Covered Slime Drop (Green)
+- Mastic Covered Slime Drop (Blue)
+- Mastic Covered Slime Drop (Purple)
+
+</details>
+
+<p> This food group provides 7 nutrition and 0.4 saturation. This group of food does not provide any additional effects. </p>
+
+<h2> Mastic Paste </h2>
+<details> <summary> Grouped Foods </summary>
+
+- Mastic Paste
+
+<details> <summary> Additional Entries </summary>
+
+- Coloured Mastic Paste (Red)
+- Coloured Mastic Paste (Orange)
+- Coloured Mastic Paste (Yellow)
+- Coloured Mastic Paste (Green)
+- Coloured Mastic Paste (Blue)
+- Coloured Mastic Paste (Purple)
+
+</details>
+</details>
+
+<p> This food group provides 3 nutrition and 0.1 saturation. This group of food does not provide any additional effects. </p>
