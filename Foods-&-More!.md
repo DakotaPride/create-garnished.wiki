@@ -50,6 +50,54 @@
 
 <p> The Bitter Almond, on the surface, looks just like a regular almond. The only key difference is that it has a slight magenta colouring. This food provides the consumer with Poison, but is used to make other foods. </p>
 
+<h2> Sweetened Nuts </h2>
+<details> <summary> Grouped Foods </summary>
+
+- Sweetened Peanuts
+- Sweetened Walnuts
+- Sweetened Almonds
+- Sweetened Pecans
+- Sweetened Macadamias
+- Sweetened Hazelnuts
+- Sweetened Cashews
+- Sweetened Pistachios
+
+</details>
+
+<p> This food group provides 6 nutrition and 0.2 saturation. This group of food does not provide any additional effects. </p>
+
+<h2> Chocolate Glazed Nuts </h2>
+<details> <summary> Grouped Foods </summary>
+
+- Chocolate Glazed Peanuts
+- Chocolate Glazed Walnuts
+- Chocolate Glazed Almonds
+- Chocolate Glazed Pecans
+- Chocolate Glazed Macadamias
+- Chocolate Glazed Hazelnuts
+- Chocolate Glazed Cashews
+- Chocolate Glazed Pistachios
+
+</details>
+
+<p> This food group provides 4 nutrition and 0.4 saturation. This group of food does not provide any additional effects. </p>
+
+<h2> Honeyed Nuts </h2>
+<details> <summary> Grouped Foods </summary>
+
+- Honeyed Peanuts
+- Honeyed Walnuts
+- Honeyed Almonds
+- Honeyed Pecans
+- Honeyed Macadamias
+- Honeyed Hazelnuts
+- Honeyed Cashews
+- Honeyed Pistachios
+
+</details>
+
+<p> This food group provides 6 nutrition and 0.4 saturation. This group of food does not provide any additional effects. </p>
+
 <h2> Melted Cinder Flour Nuts </h2>
 <details> <summary> Grouped Foods </summary> 
 
@@ -58,7 +106,7 @@
 - Melted Cinder Flour Almonds
 - Melted Cinder Flour Pecans
 - Melted Cinder Flour Macadamias
-- Melted Cinder Flour  Hazelnuts
+- Melted Cinder Flour Hazelnuts
 - Melted Cinder Flour Cashews
 - Melted Cinder Flour Pistachios 
 
