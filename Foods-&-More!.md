@@ -147,3 +147,32 @@
 <p> The Melted Cinder Flour Cashew (with effect) provides Speed for 1 and a half minutes upon consumption. </p>
 
 <p> The Melted Cinder Flour Pistachio (with effect) provides Night Vision for 1 and a half minutes upon consumption. </p>
+
+<h2> Wrapped Tangles </h2>
+<details> <summary> Grouped Foods </summary>
+
+- Wrapped Crimson Tangle
+- Wrapped Warped Tangle
+- Wrapped Sepia Tangle
+
+</details>
+
+<p> This food group provides 5 nutrition and 0.3 saturation. This group's effects vary depending on the type of tangle consumed. </p>
+
+<p> The Crimson variant has an 80% chance to provide the consumer with Fire Resistance 2 for 45 seconds. </p>
+
+<p> The Warped variant has an 80% chance to provide the consumer with Resistance 2 for 45 seconds. </p>
+
+<p> The Sepia variant has an 80% chance to provide the consumer with Spirited Resistance 2 for 45 seconds. </p>
+
+<h2> Senile Sweets </h2>
+<details> <summary> Grouped Foods </summary>
+
+- Senile Sweet (Blackstone)
+- Senile Sweet (Basalt)
+- Senile Sweet (Scoria)
+- Senile Sweet (Scorchia)
+
+</details>
+
+<p> This food group provides 4 nutrition and 0.3 saturation. This group of food does not provide any additional effects. </p>
